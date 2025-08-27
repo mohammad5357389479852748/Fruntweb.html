@@ -1,0 +1,309 @@
+<html dir="rtl">
+
+    <head>
+        <title>DigiCala</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <style>
+            .icon_CSS{
+                position: absolute;
+                top: 40%;
+                right: 15px;
+                transform: translateY(-50%);
+                color: #aaa;
+                font-size: 100%;
+                pointer-events: none;
+                right: 1%;
+
+            }
+            .search-input{
+                width: 50%;
+                height: 80%;
+                padding: 1% 3% 1% 1%;
+                border: 1px solid #ccc;
+                border-radius: 3px;
+                font-size: 100%;
+                outline: none;
+                transition: border-color 0.3s; 
+                margin-right: 2%;
+                position: absolute;
+                top: 16%;
+                background-color: rgb(243, 243, 243);
+            }
+            .Li{
+                font-size: 90%;
+                margin-left: 2%;
+                position: absolute;
+                bottom: 40%;
+                list-style: none;
+                color: rgb(188, 188, 188);
+                font-family: Tahoma;
+            }
+            .a{
+                text-decoration: none;
+                color: rgb(169, 168, 168);
+                font-family: Tahoma;
+            }
+            Li:hover{
+                border-bottom-style: solid;
+                border-bottom-color: red;
+                border-width: 2px;
+            }
+            .Circle_Of_Image{
+                width: 6%;
+                height: 64.8%; 
+                border-style: solid; 
+                border-radius: 100%; 
+                padding: .25% .25% .2% .25%; 
+                border-width: 2.5px; 
+                border-top-color: rgb(74, 0, 74);
+                border-bottom-color: rgb(152, 1, 152);
+                border-left-color: rgb(74, 0, 74);
+                border-right-color: rgb(152, 1, 152);
+                position: absolute;
+                top: 3%;
+            }
+            .div_dic{
+                width: 4.5%;
+                border-style: none;
+                border-radius: 100%;
+                background-color: aqua;
+                height: 60%;
+                margin-top: .5%;
+                z-index: -10;
+            }
+            .image{
+                width: 100%; 
+                height: 100%; 
+                border-style: none; 
+                border-radius: 100%;
+            }
+            .icons_divText{
+                width: 100%; 
+                height: 40%;
+                position: absolute;
+                bottom: -55%;
+                font-family: Tahoma; 
+            }
+            .cards1{
+                width: 12.5%; 
+                height: 90%; 
+                position: absolute; 
+                top: 5%; 
+                background-color: white
+            }
+            .card_p{
+                position: absolute; 
+                right: 5%; 
+                font-family: Tahoma; 
+                font-size: 80%;
+            }
+            .takhfif{
+                position: absolute; 
+                border-radius: 100%;
+                background-color: crimson;
+                right: 5%;width: 20%;
+                top: 75%;
+                color: white;
+                height: 8%;
+            }
+            .tooman{
+                position: absolute; 
+                left: 2.5%;
+                font-size: 75%;
+                top: 75%;
+            }
+            .location_font{
+                position: absolute;
+                top: 75%;
+                left: 20%;
+                font-family: Tahoma;
+                font-size: 120%;
+            }
+            .fontCSScard{
+                position: absolute;
+                color: gray;
+                font-family: Tahoma;
+                top: 85%;
+                left: 30%;
+            }
+        </style>
+    </head>
+    <body>
+        <div style="width: 100%; height: 28.5%;position: fixed;display: flex;justify-content: center;flex-wrap: wrap;left: -.3%;z-index: 100;border-bottom-style: solid;border-bottom-width: 1px; top: .0000000001%;">
+            <div style="width: 100%; height: 28.5%;position: fixed;display: flex;justify-content: center;flex-wrap: wrap;left: -.3%;border-bottom-width: 1px; background-color: white;">
+            <div style="width: 100%; height: 35%;position: absolute;left: .1%;top: .1%;z-index: 100;">
+                <a href="realpage.html"><img src="0277d995eb996d08752c21d2ac936d72516feb94_1755945290.webp" alt="." style="border-top-style: none;border-top-left-radius: 10px; border-top-right-radius: 10px;" width="100%" height="100%" style="border-style: solid;"></a>
+            </div>
+            <div style="width: 100%; height: 35%; left: .8%; top: .1%;"></div>
+            <div style="width: 100%; height: 40%;display: flex;flex-wrap: wrap;position: absolute;background-color: white;z-index: 50;">
+                <div style="width: 17%; height: 100%;position: absolute;top: 90%;z-index: 90;border-width: 1px;background-color: white;">
+                    <img src="DigiCala_Logo.png" alt="Logo">
+                </div>
+                <div style="width: 100%;height: 100%;position: absolute; top: 100%; right: 17%;background-color: white;">
+                    <input type="text" placeholder="جستجو" class=search-input style="border-style: none;position: absolute; right: -2%;top: -1%;">
+                    <i class="fas fa-search icon_CSS"></i>
+                <div style="width: 12%; height: 70%;border-style: solid; z-index: 200;position: absolute;left: 24%; top: 1%;border-radius: 10px;border-width: 1px;background-color: white;">
+                    <i class="fas fa-user icon" style="position: absolute; right: 5%;font-size: 150%;top: 27%;"></i>
+                    <h3 style="position: absolute; right: 22%; font-size: 150%;bottom: -27%;">ورود|ثبت نام</h3>
+                </div>
+                
+                
+                </div>
+                </div>
+            </div>
+          <i class="fas fa-bell" style="position: fixed;top: 15%;left: 21%;font-size: 150%;z-index: 300;"></i>
+          <div style="border-right-style: solid; position: fixed; top: 13%; width: 5%; height: 7%;left: .5%;border-right-width: .5px;">
+            <img src="Icon3.png" alt="Icon3" style="width: 100%; height: 100%;z-index:300;">
+          </div>
+1  <div style="width: 100%; height: 8%; position:fixed; bottom: 70%;right: .00001%;background-color: white;">
+              <ul style="display: flex;z-index: 300;background-color: white;">
+                <li class="Li" style="right: 3%;border-left-style: solid; width: 10.5%;border-left-width: 1px;border-left-color: gray;"><a href="realpage.html" class="a" style="color: black;">دسته بندی کالاها</a></li>
+                <li class="Li" style="right: 15%;"><a href="realpage.html" class="a">شگفت انگیزها</a></li>
+                <li class="Li" style="right: 25%;"><a href="realpage.html" class="a">سوپرمارکت</a></li>
+                <li class="Li" style="right: 34%;"><a href="realpage.html" class="a">طلای دیجیتال</a></li>
+                <li class="Li" style="right: 43%; border-left-style: solid;width: 8.5%;border-left-width: 1px;"><a href="realpage.html" class="a">پر فروش ترین ها</a></li>
+                <li class="Li" style="right: 53%;"><a href="realpage.html" class="a">سوالی دارید؟</a></li>
+                <li class="Li" style="right: 60.5%;"><a href="realpage.html" class="a">در دیجی کالا بفروشید!</a></li>
+               </ul>
+               <div style="width: 15%;height: 70%;position: absolute;left: 2%;border-style: none;top: 21%;border-radius: 30px;
+               background-color: rgb(249, 222, 222);"><h4 style="color: rgb(255, 125, 125); font-family: Tahoma;position: absolute; top: -40%; right: 7%;
+               z-index: 500;">شهر خود را انتخاب کنید</h4></div>
+               <div style="background-color: rgb(255, 255, 255); width: 100%; height: 15%;position: absolute; top: -25%;z-index: 900;"></div>
+          </div>
+
+
+        </div>
+        <div style="display: flex; width: 100%; height: 20%; position: absolute;bottom: 49%; left: .000001%; right: .0000008%;">
+            <div class="Circle_Of_Image" style="right: 3%;">
+                <a href="realpage.html"><img src="cbc691dc917536f49daff198885216d93b300d79_1754928841.jpg" alt="1" style="width: 100%; height: 100%;border-radius: 100%;"></a>
+            </div>
+            <div style="position: absolute;width: 6%; right: 3%; height: 20%; bottom: -3%;font-size: 100%;">خیلی خفن!!</div>
+            <div class="Circle_Of_Image" style="right: 12%;">
+                <a href="realpage.html"><img src="images (10).jpg" alt="2" style="width: 100%; height: 100%;border-radius: 100%;"></a>
+            </div>
+            <div style="position: absolute;width: 6%; right: 12%; height: 20%; bottom: -3%;font-size: 100%;">گوشی با تخفیف و قسطی!</div>
+            <div class="Circle_Of_Image" style="right: 21%;">
+                <a href="realpage.html"><img src="8d89d94e6332f80d7cf0e85f680ce39d9faf185a_1754066282.jpg" alt="3" style="width: 100%; height: 100%;border-radius: 100%;"></a>
+            </div>
+            <div style="position: absolute;width: 6%; right: 21%; height: 20%; bottom: -3%;font-size: 100%;">اینو نخر...!</div>
+            <div class="Circle_Of_Image" style="right: 30%;">
+                <a href="realpage.html"><img src="images (3).jpg" alt="4" style="width: 100%; height: 100%;border-radius: 100%;"></a>
+            </div>
+            <div style="position: absolute;width: 6%; right: 30%; height: 20%; bottom: -3%;font-size: 100%;">iPhone13 Pro</div>
+            <div class="Circle_Of_Image" style="right: 39%;">
+                <a href="realpage.html"><img src="bdb28b8e3c431c49104bbcf1685ea11c8a48e56b_1756118063.jpg" alt="5" style="width: 100%; height: 100%;border-radius: 100%;"></a>
+            </div>
+            <div style="position: absolute;width: 6%; right: 39%; height: 20%; bottom: -3%;font-size: 100%;">با طلای قسطی...</div>
+            <div class="Circle_Of_Image" style="right: 48%;">
+                <a href="realpage.html"><img src="e15d31486fe88e5652be85c461dc833dfe05e451_1754078977.jpg" alt="6" style="width: 100%; height: 100%;border-radius: 100%;"></a>
+            </div>
+            <div style="position: absolute;width: 6%; right: 48%; height: 20%; bottom: -3%;font-size: 100%;">لیوان تولید المان ارزانترین قیمت!</div>
+            <div class="Circle_Of_Image" style="right: 57%;">
+                <a href="realpage.html"><img src="4ff0f73bcf7911ad4d6ef8a8214a9406d831d7be_1753558849.jpg" alt="7" style="width: 100%; height: 100%;border-radius: 100%;"></a>
+            </div>
+            <div style="position: absolute;width: 6%; right: 57%; height: 20%; bottom: -3%;font-size: 100%;">کتاب, دوست خوب لحظه ها!</div>
+            <div class="Circle_Of_Image" style="right: 66%;">
+                <a href="realpage.html"><img src="images (8).jpg" alt="7" style="width: 100%; height: 100%;border-radius: 100%;"></a>
+            </div>
+            <div style="position: absolute;width: 6%; right: 66%; height: 20%; bottom: -3%;font-size: 100%;">خرید موبایل Galaxy A80!!!</div>
+            <div class="Circle_Of_Image" style="left: 18%;">
+                <a href="realpage.html"><img src="2b256517540ad10aa4116fda9231b89417410b76_1755862947.jpg" alt="8" style="width: 100%; height: 100%;border-radius: 100%;"></a>
+            </div>
+            <div style="position: absolute;width: 6%; right: 76%; height: 20%; bottom: -3%;font-size: 100%;">عطر خشبو ولی ارزان!</div>
+            <div class="Circle_Of_Image" style="left: 9%;">
+                <a href="realpage.html"><img src="Untitled (4).jpg" alt="9" style="width: 100%; height: 100%;border-radius: 100%;"></a>
+            </div>
+            <div style="position: absolute;width: 6%; right: 85%; height: 20%; bottom: -3%;font-size: 100%;">ماشین لباسشویی Samsung</div>
+            <div class="Circle_Of_Image" style="left: .4%;">
+                <a href="realpage.html"><img src="Untitled (5).jpg" alt="9" style="width: 100%; height: 100%;border-radius: 100%;"></a>
+            </div>
+            <div style="position: absolute;width: 6%; right: 94%; height: 20%; bottom: -3%;font-size: 100%;">فر Datis</div>
+
+
+        </div>
+        <div style="position: relative; width: 100%; height: 60%; top: 57%; border-style: none;">
+            <a href="realpage.html"><img src="BigestImage.png" alt="حراج سر ماه!" style="width: 100%; height: 100%;"></a>
+        </div>
+        <div style="background-color: green; font-size: 150%;font-family: Tahoma; position: fixed; bottom: 1%; left: 1%; width: 20%; height: 9%;border-style: none;
+        border-radius: 30px;color: white;justify-content: center;"><h4 style="position: absolute; left: 5%; top: -30%;">فروشگاه|سوپرمارکت</h4></div>
+
+        <div style="border-style: none; width: 100%;height: 15%; position: relative; top: 57%; display: flex;">
+            <div class="div_dic" style="position: absolute; top: 2%; right: 3.5%;">
+                <img src="Icon_1.png" alt="1" class="image">
+                <div style="right: 1%" class="icons_divText">حراج سرماه</div>
+            </div>
+            <div class="div_dic" style="position: absolute; top: 2%; right: 13.5%;">
+                <img src="Icon_11.png" alt="2" class="image">
+                <div style="right: 1%;" class="icons_divText">طلای.دیجیتال بدون.کارمزد</div>
+            </div>
+            <div class="div_dic" style="position: absolute; top: 2%; right: 23.5%;">
+                <img src="Icon_10.png" alt="3" class="image">
+                <div style="right: 1%;" class="icons_divText">اولینiPhone17 رو.ببر</div>
+            </div>
+            <div class="div_dic" style="position: absolute; top: 2%; right: 33.5%;">
+                <img src="Icon_9.png" alt="4" class="image">
+                <div style="right: 1%;" class="icons_divText">بازگشت بمدرسه</div>
+            </div>
+            <div class="div_dic" style="position: absolute; top: 2%; right: 43.5%;">
+                <img src="Icon_7.png" alt="5" class="image">
+                <div style="right: 1%;" class="icons_divText">تخفیف اولین.خرید</div>
+            </div>
+            <div class="div_dic" style="position: absolute; top: 2%; right: 53.5%;">
+                <img src="Icon_6.png" alt="6" class="image">
+                <div style="right: 1%;" class="icons_divText">اشتراک پلاس</div>
+            </div>
+            <div class="div_dic" style="position: absolute; top: 2%; right: 63.5%;">
+                <img src="Icon_5.png" alt="7" class="image">
+                <div style="right: 1%;" class="icons_divText">طلاتو بفروش</div>
+            </div>
+            <div class="div_dic" style="position: absolute; top: 2%; right: 73.5%;">
+                <img src="Icon_4.png" alt="8" class="image">
+                <div style="right: 1%;" class="icons_divText">برای فردای.بچها</div>
+            </div>
+            <div class="div_dic" style="position: absolute; top: 2%; right: 83.5%;">
+                <img src="Icon_3.png" alt="9" class="image">
+                <div style="right: 1%;" class="icons_divText">جدیدترین کالاها</div>
+            </div>
+            <div class="div_dic" style="position: absolute; top: 2%; right: 93.5%;">
+                <img src="Icon_2.png" alt="10" class="image">
+                <div style="right: 1%" class="icons_divText">بیشتر</div>
+            </div>
+
+ 
+
+        </div>
+
+        <div style="position: relative; top: 65%; width: 100%; height: 50%;border-style: none;background-color: rgb(246, 0, 0);border-radius: 10px;z-index: -1;display: flex; gap: 1%;">
+            <div style="position: absolute;width: 12.5%; height: 98%; border-top-right-radius: 10px; border-bottom-right-radius: 10px;display: flex;gap: 1%;">  
+                <div style="position: absolute; width: 60%; height: 28%; top: 40%;border-style: none;right: 20%;top: 5%;font-family: Tahoma;
+                color: white;"><h2 style="position: absolute; right: 5%;bottom: -15%;">پیشنهاد شگفت انگیز!</h2></div>
+                <div style="position: absolute; width:60%; height: 28%;top: 60%;right: 10%;right: 20%; bottom: 20%;">
+                    <img src="DigiAmazing.png" alt="Amazing_kala" style="width: 100%;height: 100%;">
+                </div>
+                <div style="background-color: white;margin-right: 1%;position: absolute; right: 65%; top: 40%; font-size: 150%; font-family: Tahoma;">23</div>
+                <div style="position: absolute; right: 62%; top: 40%;font-size: 150%;">:</div>
+                <div style="background-color: white;margin-right: 1%;position: absolute; right: 45%; top: 40%; font-size: 150%; font-family: Tahoma;">59</div>
+                <div style="position: absolute; right: 42%; top: 40%;font-size: 150%;">:</div>
+                <div style="background-color: white;margin-right: 1%;position: absolute; right: 25%; top: 40%; font-size: 150%; font-family: Tahoma;">59</div>
+            </div>
+            <div class="cards1" style="right: 13.5%;">
+                <a href="realpage.html"><img src="images (9).jpg" alt="گوشی تاشو" style="width: 100%; height: 50%;"></a>
+                <p class="card_p">گوشی Samsung مدل تاشو Galaxy A34 ارزان ترین قیمت حافظه 200 گیگ</p>
+                <div class="takhfif">6%</div>
+                <div class="tooman">تومان</div>
+                <div class="location_font">8,899,000</div>
+                <div class="fontCSScard"><del>9,465,300</del></div>
+            </div>
+            <div class="cards1" style="right: 27%;">
+                <a href="realpage.html"><img src="Untitled (3).jpg" alt="جاروبرقی" style="width: 100%; height: 50%;"></a>
+                <p class="card_p">یخچال فریزر دو قلو Samsung مدل s12</p>
+
+            </div>
+        </div>
+
+
+</body>
+
+</html>
